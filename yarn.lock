@@ -1217,7 +1217,7 @@ __metadata:
     eslint: "npm:^8.57.1"
     eslint-config-prettier: "npm:^10.1.8"
     eslint-plugin-prettier: "npm:^5.5.7"
-    marked: "npm:^17.0.6"
+    marked: "npm:^18.4.1"
     marked-smartypants: "npm:^1.1.12"
     marked-xhtml: "npm:^1.0.15"
     node-html-to-image: "npm:^5.0.0"
@@ -2872,12 +2872,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"marked@npm:^17.0.6":
-  version: 17.0.6
-  resolution: "marked@npm:17.0.6"
+"marked@npm:^18.4.1":
+  version: 18.4.1
+  resolution: "marked@npm:18.4.1"
   bin:
     marked: bin/marked.js
-  checksum: 10/46dac9481c028b6ab36f093084842f5c020329eb5529fa96ed22112f1f3a79b51b2f2c169a8b104b28c3ed09842ef372260dee08946fb1f7b1c70a7fb6f5cdc0
+  checksum: 10/113abe0ace6a99af57ae7f94735cb26fc9949ecd0b6a202634a8c3c9b454479734640714b9623db6bd010fc676ee14202fbc0c112095c7e3aeb535c2588319a4
   languageName: node
   linkType: hard
 
