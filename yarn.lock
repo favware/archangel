@@ -1234,7 +1234,7 @@ __metadata:
     tsup: "npm:^8.5.1"
     typescript: "npm:^5.6.3"
     utf-8-validate: "npm:^6.1.0"
-    ws: "npm:^8.23.3"
+    ws: "npm:^8.23.4"
     zlib-sync: "npm:^0.1.10"
   languageName: unknown
   linkType: soft
@@ -4288,9 +4288,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ws@npm:^8.17.0, ws@npm:^8.18.0, ws@npm:^8.23.3":
-  version: 8.23.3
-  resolution: "ws@npm:8.23.3"
+"ws@npm:^8.17.0, ws@npm:^8.18.0, ws@npm:^8.23.4":
+  version: 8.23.4
+  resolution: "ws@npm:8.23.4"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -4299,7 +4299,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10/04230b2a6f93ea0e24fe6b3fc111eb595fa63e968a664c2f6d0eb11da85bdcca88c32ccbd990c2a3b6333fb87829ffbbea1e2b53f718126792761f90930119e5
+  checksum: 10/8c491cbd069c15942d404a97bc1682f00df530ae5641f5f39f54f96d59647018d9fd9d6392aa66bba8bca94a5e21fcfdd24374ebb0c0ee46fd9ded5bbdf1e0b9
   languageName: node
   linkType: hard
 
